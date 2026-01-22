@@ -1,0 +1,30 @@
+A module should be responsible only for single actor. 
+If it contains functionalities of different actor then break into classes.
+
+
+Actor = A group of people who want system to change in same way. 
+HRs wants the system according to them. 
+DBAs want according to them. 
+Therefor a class / module should not contain multiple actors wishes. 
+Example 
+Employee{
+    payRoll() -> Accounting
+    GenerateReport() -> HR
+    Save() -> DB
+}
+
+S/w doesnt fail because code long.
+it fails because changes collide. 
+
+All logic lives together then it will break the code. 
+merge become risky.
+
+
+
+SRP exists to protect teams from each other's changes.
+
+
+1. Accidental Duplication
+2. Merge conflicts
+
+

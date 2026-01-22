@@ -1,0 +1,14 @@
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\bin\Debug\net10.0\Open CLose Principle.exe
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\bin\Debug\net10.0\Open CLose Principle.deps.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\bin\Debug\net10.0\Open CLose Principle.runtimeconfig.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\bin\Debug\net10.0\Open CLose Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\bin\Debug\net10.0\Open CLose Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\Open CLose Principle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\Open CLose Principle.AssemblyInfoInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\Open CLose Principle.AssemblyInfo.cs
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\Open CLose Principle.csproj.CoreCompileInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\Open CLose Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\refint\Open CLose Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\Open CLose Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\Open CLose Principle.genruntimeconfig.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Open CLose Principle\obj\Debug\net10.0\ref\Open CLose Principle.dll

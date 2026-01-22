@@ -1,0 +1,14 @@
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\bin\Debug\net10.0\Single Responsiblity Principle.exe
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\bin\Debug\net10.0\Single Responsiblity Principle.deps.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\bin\Debug\net10.0\Single Responsiblity Principle.runtimeconfig.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\bin\Debug\net10.0\Single Responsiblity Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\bin\Debug\net10.0\Single Responsiblity Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\Single Responsiblity Principle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\Single Responsiblity Principle.AssemblyInfoInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\Single Responsiblity Principle.AssemblyInfo.cs
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\Single Responsiblity Principle.csproj.CoreCompileInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\Single Responsiblity Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\refint\Single Responsiblity Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\Single Responsiblity Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\Single Responsiblity Principle.genruntimeconfig.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Single Responsiblity Principle\obj\Debug\net10.0\ref\Single Responsiblity Principle.dll

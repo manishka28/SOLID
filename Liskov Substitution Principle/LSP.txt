@@ -1,0 +1,63 @@
+If S is a subtype of T, then objects of type T may be replaced with objects of type S without altering the correctness of the program.
+
+LSP is about behavior, not inheritance.
+
+Substypes must be usable everywhere their base type is expected. - without surprises(ifs)
+If replacing a base class with subclass breaks behavior -> LSP is violated. 
+
+Square can't be used in place of rectangle . 
+But Square and Rectangle can be used in place of Shape. 
+
+If a method expects an object of Parent class , it should work well with all its subclasses as well. 
+
+If subclasses:
+change meaning
+add restrictions
+break assumptions
+
+Then:
+clients add if checks
+OCP collapses
+architecture becomes polluted
+
+LSP exists to protect OCP. [ Correct Use of Inheritance]
+
+
+class Rectangle
+{
+    public virtual void SetWidth(int w) { }
+    public virtual void SetHeight(int h) { }
+}
+
+class Square : Rectangle
+{
+    public override void SetWidth(int w)
+    {
+        base.SetWidth(w);
+        base.SetHeight(w);
+    }
+}
+Rectangle r = new Square();
+r.SetWidth(5);
+r.SetHeight(2);
+
+assert(r.Area() == 10); //FAILS
+
+
+Example: API violation
+
+All taxi services accept:
+
+/pickupAddress/{x}/destination/{y}
+
+
+One provider changes it to:
+
+/pickupAddress/{x}/dest/{y}
+
+
+Now clients need special cases
+Architecture polluted with adapters
+LSP violation at system level
+
+

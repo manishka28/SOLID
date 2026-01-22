@@ -1,0 +1,43 @@
+Client should not be forced to depend on methods they do not use. 
+
+Instead of one large general purpose interface, prefer many small client specific interfaces. 
+ 
+ISP exists to minimize unnecessary dependencies. 
+
+If a module depends on:
+methods it doesn’t call
+data it doesn’t care about
+features it doesn’t use
+
+Then:
+changes propagate unnecessarily
+rebuilds happen for no reason
+systems become tightly coupled
+
+5. Static vs Dynamic languages (important insight)
+Static (Java, C#)
+
+Interfaces are explicit
+Dependencies are compile-time
+
+ISP violations cause:
+recompilation
+redeployment
+fragile builds
+
+👉 ISP is critical here
+
+Dynamic (Python, Ruby)
+
+Interfaces are implicit
+No compile-time dependency chain
+
+ISP violations cause:
+runtime errors
+hidden coupling
+late failures
+
+👉 ISP still matters, just hurts later
+
+
+ISP minimizes the blast radius of change by eliminating unused dependencies.

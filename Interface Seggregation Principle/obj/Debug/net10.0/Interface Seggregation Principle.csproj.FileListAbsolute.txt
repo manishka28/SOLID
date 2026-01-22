@@ -1,0 +1,14 @@
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\Interface Seggregation Principle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\Interface Seggregation Principle.AssemblyInfoInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\Interface Seggregation Principle.AssemblyInfo.cs
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\Interface Seggregation Principle.csproj.CoreCompileInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\bin\Debug\net10.0\Interface Seggregation Principle.exe
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\bin\Debug\net10.0\Interface Seggregation Principle.deps.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\bin\Debug\net10.0\Interface Seggregation Principle.runtimeconfig.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\bin\Debug\net10.0\Interface Seggregation Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\bin\Debug\net10.0\Interface Seggregation Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\Interface Seggregation Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\refint\Interface Seggregation Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\Interface Seggregation Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\Interface Seggregation Principle.genruntimeconfig.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Interface Seggregation Principle\obj\Debug\net10.0\ref\Interface Seggregation Principle.dll

@@ -1,0 +1,101 @@
+The direction of dependency should point towards stability , not towards details. 
+Interface is just the tool to achieve it.
+
+
+Without DIP: 
+Business Logic → Database → Framework → OS
+
+
+With DIP:
+Business Logic → Abstraction ← Database
+
+High-level policies should not depend on low-level details.
+Both should depend on abstractions.
+
+High-level = business rules
+Low-level = DB, UI, frameworks, APIs
+
+-----------  NOTE -------
+Never use if (x is ConcreteType) in high-level code.
+That’s a design smell screaming “SOLID violation”.
+
+
+Changing an interface ->  breaks many implementations. 
+Chaning an implementation -> breaks nothing else. 
+
+-> Interfaces more stabloe than implementations.
+
+
+HOW DIP implement all four: 
+
+1. SRP+DIP :
+
+SRP -> one reason to change
+DIP -> dont mix business rules and implementation. 
+
+SRP creates the separation the DIP needs. 
+
+2. OCP+DIP
+OCP -> Open for extension , closed for modification. 
+DIP achieves this by:
+
+IRepository ← SqlRepository
+             MongoRepository
+
+
+You add behavior by:
+
+adding implementations
+
+not modifying business code
+
+👉 DIP is the mechanism that makes OCP possible
+
+
+
+3. DIP+LSP
+DIP depends on abstractions. 
+LSP says implementations must be substitutable. 
+
+
+If LSP is violated 
+IRepository repo = new SqlRepository();
+repo.Save(null); // crashes in one impl
+Now abstraction is unstable → DIP fails.
+
+LSP keeps abstractions trustworthy. 
+
+
+
+4. DIP+ISP
+
+DIP depend on abstraction. 
+ISP keeps abstraction small and focused. 
+
+ISP keeps abstraction stable for DIP. 
+
+SRP → creates separated responsibilities
+ISP → keeps abstractions small
+LSP → keeps abstractions correct
+OCP → enables safe extension
+-----------------------------
+DIP → locks architecture in place
+DIP is the RESULT of doing the others right.
+
+
+
+
+Electrical socket analogy ⚡
+
+Wall socket = abstraction
+
+Charger brands = implementations
+
+Phone = high-level policy
+
+Phone depends on:
+✔ socket
+❌ brand of charger
+
+If charger changes → phone still works
+That is DIP

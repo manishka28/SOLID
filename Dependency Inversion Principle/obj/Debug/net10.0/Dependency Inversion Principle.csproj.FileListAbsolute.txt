@@ -1,0 +1,14 @@
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\bin\Debug\net10.0\Dependency Inversion Principle.exe
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\bin\Debug\net10.0\Dependency Inversion Principle.deps.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\bin\Debug\net10.0\Dependency Inversion Principle.runtimeconfig.json
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\bin\Debug\net10.0\Dependency Inversion Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\bin\Debug\net10.0\Dependency Inversion Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\Dependency Inversion Principle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\Dependency Inversion Principle.AssemblyInfoInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\Dependency Inversion Principle.AssemblyInfo.cs
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\Dependency Inversion Principle.csproj.CoreCompileInputs.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\Dependency Inversion Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\refint\Dependency Inversion Principle.dll
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\Dependency Inversion Principle.pdb
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\Dependency Inversion Principle.genruntimeconfig.cache
+C:\Users\ManishkaGupta\Desktop\DSA_C#\SOLID\Dependency Inversion Principle\obj\Debug\net10.0\ref\Dependency Inversion Principle.dll
